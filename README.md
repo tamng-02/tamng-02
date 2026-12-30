@@ -1,16 +1,25 @@
-## Hi there 👋
+# Tam Doan Nguyen
 
-<!--
-**tamng-02/tamng-02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI, Data & Business Transformation**
 
-Here are some ideas to get you started:
+I explore how AI, analytics and process intelligence can turn complex business challenges into practical, value-driven solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of interest
+
+- **AI & Agentic Systems** — use case discovery, value assessment and responsible adoption
+- **Data & Business Intelligence** — machine learning, explainability, data modeling and decision support
+- **Business Transformation** — process intelligence, process modeling and operational improvement
+
+## Project portfolio
+
+Selected academic case studies currently being prepared for publication:
+
+| Project | Focus |
+| --- | --- |
+| Explainable AI — COMPAS | Machine learning evaluation and explanation robustness |
+| Procurement Data Warehouse | Data quality, dimensional modeling, ETL and business intelligence |
+| Business Process Transformation | Business process analysis, BPMN and improvement opportunities |
+
+## Tools & methods
+
+Python · SQL · PostgreSQL · Machine Learning · Explainable AI · BPMN · Tableau
